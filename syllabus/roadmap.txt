@@ -1,0 +1,290 @@
+PYTHON DSA ROADMAP
+
+========================
+1. PYTHON BASICS
+========================
+- Variables
+- Data Types
+- Input / Output
+- Operators
+- Conditions (if-else)
+- Loops
+- Functions
+- Recursion
+- List Comprehension
+
+Practice:
+- Basic math problems
+- Pattern printing
+- Small logic building
+
+========================
+2. PYTHON DATA STRUCTURES
+========================
+- List
+- Tuple
+- Set
+- Dictionary
+- String Operations
+
+Must Learn:
+- Indexing
+- Slicing
+- Traversing
+- Built-in methods
+
+Practice:
+- Reverse string
+- Remove duplicates
+- Frequency count
+- Sorting
+
+========================
+3. TIME & SPACE COMPLEXITY
+========================
+- Big O Notation
+- O(1)
+- O(log n)
+- O(n)
+- O(n log n)
+- O(n²)
+
+Understand:
+- Best Case
+- Worst Case
+- Space Complexity
+
+========================
+4. ARRAYS / LIST PROBLEMS
+========================
+- Traversal
+- Searching
+- Insertion
+- Deletion
+- Prefix Sum
+- Sliding Window
+- Two Pointer
+
+Practice:
+- LeetCode Easy Arrays
+
+========================
+5. STRINGS
+========================
+- Palindrome
+- Anagram
+- Frequency Map
+- String Matching
+- Sliding Window
+
+Practice:
+- Longest substring
+- Reverse words
+- Count characters
+
+========================
+6. SEARCHING
+========================
+- Linear Search
+- Binary Search
+
+Practice:
+- First occurrence
+- Lower bound
+- Search in rotated array
+
+========================
+7. SORTING
+========================
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+
+Understand:
+- Stable sorting
+- In-place sorting
+
+========================
+8. HASHING
+========================
+- HashMap / Dictionary
+- HashSet
+
+Practice:
+- Frequency counting
+- Duplicate detection
+- Pair sum problems
+
+========================
+9. LINKED LIST
+========================
+- Singly Linked List
+- Doubly Linked List
+- Circular Linked List
+
+Operations:
+- Insert
+- Delete
+- Reverse
+- Detect cycle
+
+========================
+10. STACK
+========================
+- Stack using list
+- Push / Pop
+- Applications
+
+Practice:
+- Balanced parentheses
+- Next greater element
+
+========================
+11. QUEUE
+========================
+- Queue
+- Circular Queue
+- Deque
+- Priority Queue
+
+Practice:
+- BFS basics
+
+========================
+12. RECURSION + BACKTRACKING
+========================
+- Recursive thinking
+- Base condition
+- Backtracking
+
+Practice:
+- Subsets
+- Permutations
+- N-Queens
+- Sudoku Solver
+
+========================
+13. TREES
+========================
+- Binary Tree
+- BST
+- Tree Traversals
+
+Traversals:
+- Inorder
+- Preorder
+- Postorder
+- Level Order
+
+Practice:
+- Height
+- Diameter
+- Lowest Common Ancestor
+
+========================
+14. HEAP
+========================
+- Min Heap
+- Max Heap
+- Heapify
+- Priority Queue
+
+Practice:
+- K largest elements
+- Heap sort
+
+========================
+15. GRAPH
+========================
+- Graph Representation
+- BFS
+- DFS
+
+Advanced:
+- Dijkstra
+- Topological Sort
+- Union Find
+
+Practice:
+- Connected components
+- Shortest path
+
+========================
+16. GREEDY ALGORITHMS
+========================
+- Activity Selection
+- Fractional Knapsack
+- Interval Problems
+
+========================
+17. DYNAMIC PROGRAMMING
+========================
+- Memoization
+- Tabulation
+
+Important Problems:
+- Fibonacci
+- Knapsack
+- LIS
+- Coin Change
+
+========================
+18. TRIES
+========================
+- Insert
+- Search
+- Prefix matching
+
+========================
+19. SEGMENT TREE + FENWICK TREE
+========================
+- Range Sum Query
+- Updates
+
+========================
+20. ADVANCED TOPICS
+========================
+- Bit Manipulation
+- Monotonic Stack
+- Sliding Window Advanced
+- Disjoint Set Union
+
+========================
+21. PRACTICE PLATFORMS
+========================
+- LeetCode
+- CodeStudio
+- HackerRank
+- GeeksforGeeks
+- Codeforces
+
+========================
+22. INTERVIEW PREPARATION
+========================
+- Mock Interviews
+- Timed Contest
+- Revision Notes
+- Solve Medium Problems Daily
+
+========================
+23. PROJECT IDEA
+========================
+Build:
+- Contact Manager
+- Snake Game
+- Mini Search Engine
+- Chat App Logic
+- File Organizer
+
+========================
+FINAL GOAL
+========================
+Easy Problems -> Medium -> Hard
+
+Target:
+- 300+ DSA Questions
+- Strong Problem Solving
+- Contest Practice
+- Interview Ready
